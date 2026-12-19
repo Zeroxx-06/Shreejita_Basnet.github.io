@@ -1,0 +1,14 @@
+PUT YOUR INTRO VIDEO HERE
+=========================
+
+Expected file (already wired in js/config.js):
+
+    Its my birthday YAAAAY_#explore #fyp #beybladeburst #foryou #animation.mp4
+
+Notes:
+- Spaces and # in the filename are handled by the website automatically.
+- Optionally rename the file to "intro.mp4" and update
+  SITE.introVideo in assets/js/config.js — it is more URL-friendly.
+- If no video is present, the site simply skips the intro and opens
+  directly on the hero — nothing breaks.
+- Recommended: MP4 (H.264 + AAC), 1080p or smaller, so it plays on phones.

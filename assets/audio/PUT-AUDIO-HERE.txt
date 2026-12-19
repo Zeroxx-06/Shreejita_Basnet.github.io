@@ -1,0 +1,11 @@
+OPTIONAL BACKGROUND MUSIC
+=========================
+
+1. Drop a music file here, e.g.  music.mp3
+2. Open assets/js/config.js and set:
+
+     backgroundAudio: "assets/audio/music.mp3"
+
+The elegant Sound toggle in the navigation appears automatically.
+Leave the value "" for no music. The intro video's own audio stays
+independent from this background music.

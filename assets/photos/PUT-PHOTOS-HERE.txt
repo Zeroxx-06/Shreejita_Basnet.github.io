@@ -1,0 +1,22 @@
+PUT YOUR PHOTOGRAPHS HERE
+=========================
+
+For each age that has a real photograph:
+
+1. Copy the photo into this folder, e.g.  age-01.jpg
+2. Open assets/js/config.js
+3. Find the matching age and set:   photo: "age-01.jpg"
+
+The website then automatically:
+- shows the original photograph (VERSION A)
+- generates the tiny pixel-block "PIXEL MEMORY" miniature (VERSION B)
+- shows both together with a compare toggle
+
+Leave  photo: null  for any age without a photo — a beautiful
+pixel-art age visual is shown instead. Nothing breaks.
+
+Tips:
+- Portrait or landscape both work; proportions are always preserved.
+- JPG, PNG or WebP. Around 1000-1600 px on the long side is ideal.
+- Do not rename files after setting them in config.js.
+- Age 18 photo is also shown large in the dark "SHE'S 18." finale.
