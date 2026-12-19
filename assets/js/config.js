@@ -311,6 +311,17 @@ const SITE = {
   },
 
   /* ------------------------------------------------------------------
+     THE FOREVER BLOOM — the code-grown bouquet section
+     (all copy for the animated flower experience lives here)
+  ------------------------------------------------------------------ */
+  bloom: {
+    eyebrow: "A GIFT THAT NEVER FADES",
+    title: "THE FOREVER <em>BLOOM</em>",
+    subtitle: "Every petal here was grown from pure code — a bouquet that will never wilt, made for a girl who never stops blooming.",
+    hint: "touch the bouquet · it blooms for you"
+  },
+
+  /* ------------------------------------------------------------------
      FOOTER
   ------------------------------------------------------------------ */
   footer: {
