@@ -11,6 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/bouquet.css">
 </head>
 
 <body class="intro-lock">
@@ -98,6 +99,20 @@
       </div>
     </section>
 
+    <!-- ==================== THE FOREVER BLOOM (code-grown bouquet) ==================== -->
+    <section class="bq-section" id="bloom">
+      <div class="bq-head">
+        <p class="bq-eyebrow reveal" data-bq-cfg="eyebrow"></p>
+        <h2 class="bq-title reveal" data-bq-cfg="title"></h2>
+        <p class="bq-sub reveal" data-bq-cfg="subtitle"></p>
+      </div>
+      <div class="bq-stage" aria-label="An animated birthday bouquet. Tap it and it blooms.">
+        <div class="bq-svg-wrap"></div>
+        <canvas class="bq-particles" aria-hidden="true"></canvas>
+      </div>
+      <p class="bq-hint reveal"><span class="bq-hint-star" aria-hidden="true">✦</span><span data-bq-cfg="hint"></span><span class="bq-hint-star" aria-hidden="true">✦</span></p>
+    </section>
+
     <!-- ==================== CELEBRATION ==================== -->
     <section class="celebration" id="birthday">
       <canvas id="confetti" class="confetti-canvas" aria-hidden="true"></canvas>
@@ -146,5 +161,6 @@
   <script src="assets/js/pixel.js"></script>
   <script src="assets/js/intro.js"></script>
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/bouquet.js"></script>
 </body>
 </html>
